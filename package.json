@@ -28,7 +28,7 @@
   },
   "devDependencies": {
     "@cargosense/eslint-config": "^6.3.0",
-    "stylelint": "^17.16.0"
+    "stylelint": "^18.1.0"
   },
   "peerDependencies": {
     "stylelint": ">=17.16.0"
